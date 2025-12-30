@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Gaming PC Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>GAMING PC GUIDE</h1>
+  <p>FPS・初心者向け ゲーミングPC解説サイト</p>
+</header>
+
+<nav>
+  <a href="#about">ゲーミングPCとは</a>
+  <a href="#build">おすすめ構成</a>
+  <a href="#gpu">GPU比較</a>
+  <a href="#apex">Apex設定</a>
+  <a href="#fps">FPS診断</a>
+  <a href="#bto">BTOメーカー</a>
+</nav>
+
+<section>
+
+  <h2 id="about">ゲーミングPCとは？</h2>
+  <div class="card">
+    <p>
+      ゲーミングPCとは、高性能なCPUやGPUを搭載し、
+      Apex Legends、Minecraft、GTA5などのゲームを
+      高画質・高FPSで快適に遊ぶためのパソコンです。
+    </p>
+  </div>
+  <h2 id="build">おすすめ構成（10〜15万円）</h2>
+  <h2 id="build-all">おすすめ構成 一覧</h2>
+
+<div class="card">
+  <h3>💻 初心者向け（〜10万円）</h3>
+  <ul>
+    <li>CPU：Ryzen 5 4500 / Core i3-10100</li>
+    <li>GPU：GTX 1650 / GTX 1660 Super</li>
+    <li>メモリ：16GB</li>
+    <li>SSD：500GB</li>
+    <li>用途：Minecraft・Apex（低〜中設定）</li>
+    <li>期待FPS（Apex）：60〜90fps</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>🔥 バランス型（10〜15万円）</h3>
+  <ul>
+    <li>CPU：Ryzen 5 5600 / Core i5-12400</li>
+    <li>GPU：RTX 3060</li>
+    <li>メモリ：16GB</li>
+    <li>SSD：1TB NVMe</li>
+    <li>用途：Apex・Fortnite・Valorant（中〜高設定）</li>
+    <li>期待FPS（Apex）：120〜144fps</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>⚡ 高FPSゲーム向け（15〜20万円）</h3>
+  <ul>
+    <li>CPU：Ryzen 7 5800X / Core i7-12700</li>
+    <li>GPU：RTX 3060 Ti / RTX 4060 Ti</li>
+    <li>メモリ：16GB〜32GB</li>
+    <li>SSD：1TB NVMe</li>
+    <li>用途：Apex・Valorant（高設定・高フレーム）</li>
+    <li>期待FPS（Apex）：144〜180fps</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>🏆 プロ & 競技向け（20万円＋）</h3>
+  <ul>
+    <li>CPU：Ryzen 9 5900X / Core i9-12900</li>
+    <li>GPU：RTX 4070 / RTX 4080</li>
+    <li>メモリ：32GB</li>
+    <li>SSD：1TB〜2TB NVMe</li>
+    <li>用途：プロ競技・配信同時プレイ</li>
+    <li>期待FPS（Apex）：200fps以上</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>🧠 配信 & 編集重視</h3>
+  <ul>
+    <li>CPU：Ryzen 7 7700X / Core i7-13700</li>
+    <li>GPU：RTX 4070 Ti</li>
+    <li>メモリ：32GB</li>
+    <li>SSD：2TB NVMe</li>
+    <li>用途：ゲーム＋配信＋動画編集</li>
+    <li>期待FPS（Apex）：160〜200fps</li>
+  </ul>
+</div>
+
+
+  <h2 id="cpu">CPU比較表（Ryzen 5 5600 vs Core i5-12400）</h2>
+<div class="card">
+  <table class="gpu-table">
+    <tr>
+      <th>項目</th>
+      <th>Ryzen 5 5600</th>
+      <th>Core i5-12400</th>
+    </tr>
+
+    <tr>
+      <td>コア / スレッド</td>
+      <td>6C / 12T</td>
+      <td>6C / 12T</td>
+    </tr>
+
+    <tr>
+      <td>ベース / ブースト</td>
+      <td>3.5GHz / 4.4GHz</td>
+      <td>2.5GHz / 4.4GHz</td>
+    </tr>
+
+    <tr>
+      <td>L3キャッシュ</td>
+      <td>32MB</td>
+      <td>18MB</td>
+    </tr>
+
+    <tr>
+      <td>製造プロセス</td>
+      <td>7nm</td>
+      <td>Intel 7</td>
+    </tr>
+
+    <tr>
+      <td>シングルコア性能</td>
+      <td>◎</td>
+      <td>◎+</td>
+    </tr>
+
+    <tr>
+      <td>マルチコア性能</td>
+      <td>◎</td>
+      <td>○</td>
+    </tr>
+
+    <tr>
+      <td>FPS安定性</td>
+      <td>高い</td>
+      <td>非常に高い</td>
+    </tr>
+
+    <tr>
+      <td>消費電力（TDP）</td>
+      <td>65W</td>
+      <td>65W</td>
+    </tr>
+
+    <tr>
+      <td>発熱</td>
+      <td>やや低め</td>
+      <td>低め</td>
+    </tr>
+
+    <tr>
+      <td>冷却のしやすさ</td>
+      <td>◎</td>
+      <td>◎</td>
+    </tr>
+
+    <tr>
+      <td>コスパ</td>
+      <td>非常に高い</td>
+      <td>高い</td>
+    </tr>
+
+    <tr>
+      <td>おすすめ用途</td>
+      <td>Apex / Fortnite</td>
+      <td>VALORANT / FPS全般</td>
+    </tr>
+  </table>
+</div>
+
+
+  <h2 id="apex">Apex Legends おすすめ設定</h2>
+  <div class="card">
+    <ul>
+      <li>画面モード：フルスクリーン</li>
+      <li>解像度：1920×1080</li>
+      <li>V-Sync：無効</li>
+      <li>影の品質：低</li>
+      <li>テクスチャ品質：中</li>
+      <li>アンチエイリアス：無効</li>
+    </ul>
+    <p>💡 FPS重視なら「低〜中設定」がおすすめ。</p>
+  </div>
+
+  <h2 id="fps">FPS診断ツール</h2>
+
+<div class="card fps-card">
+
+  <div class="fps-controls">
+    <select id="gpuSelect">
+      <option value="">GPU選択</option>
+      <option value="3060">RTX 3060</option>
+      <option value="4060">RTX 4060</option>
+    </select>
+
+    <select id="cpuSelect">
+      <option value="">CPU選択</option>
+      <option value="low">Core i5 / Ryzen 5（旧）</option>
+      <option value="mid">Core i5-12400 / R5 5600</option>
+      <option value="high">Core i7 / Ryzen 7</option>
+    </select>
+
+    <select id="gameSelect">
+      <option value="">ゲーム選択</option>
+      <option value="apex">Apex Legends</option>
+      <option value="valorant">VALORANT</option>
+      <option value="fortnite">Fortnite</option>
+    </select>
+  </div>
+
+  <button class="diagnose-btn" onclick="diagnose()">🎮 FPSを診断</button>
+
+  <p id="result" class="fps-result">ここに結果が表示されます</p>
+
+  <canvas id="fpsChart"></canvas>
+
+
+
+</div>
+  </div>
+
+  <h2 id="bto">おすすめBTOメーカー</h2>
+  <div class="card">
+    <h3>🛒 ドスパラ</h3>
+    <p>即納モデルが多く、初心者向け。</p>
+
+    <h3>🛒 マウスコンピューター</h3>
+    <p>国内生産でサポートが安心。</p>
+
+    <h3>🛒 パソコン工房</h3>
+    <p>価格帯が広く、カスタマイズ性が高い。</p>
+  </div>
+
+</section>
+
+<button class="mode-toggle" onclick="toggleMode()">🌙 ライト / ダーク切替</button>
+
+<footer>
+  © 2025 Gaming PC Guide
+</footer>
+
+<!-- グラフ用 -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
